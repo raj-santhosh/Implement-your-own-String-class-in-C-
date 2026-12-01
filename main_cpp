@@ -1,0 +1,14 @@
+#include "my_string.h"
+int main()
+{
+        String s1(" batMAN"),s2("dark"),s3;
+        cout << "Enter a string :" << endl;
+        cin >> s1 >> s2;
+        cout << s1 <<" "<< s2 <<endl;
+
+        //s3 = strcpy(s2,s1);
+        //strlwr(s3);
+
+        //bool d=s1<s2;
+        //cout << "bool result:"<< d << endl;
+}
