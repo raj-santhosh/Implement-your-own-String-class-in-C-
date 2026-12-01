@@ -68,14 +68,10 @@ Implemented custom string operations using friend functions to directly access a
 ## Compilation and Execution
 
 Compile using GCC:
-
-g++ main.cpp source.cpp -o string_project
+      g++ main.cpp source.cpp -o string_project
 
 Run on Linux:
-
-./string_project
-
-Note: Adjust the source filenames according to your project structure.
+      ./string_project
 
 ## Learning Outcomes
 
